@@ -1,5 +1,9 @@
 # LANGUAGES
 
+> Đây là bản công khai của một dự án nhóm. Dự án được phát triển trong repo gốc của nhóm
+> với khoảng 310 commit, hoàn thành tháng 7/2025. Lịch sử commit không được đưa sang,
+> nên repo này chỉ chứa mã nguồn ở phiên bản cuối.
+
 Nền tảng luyện thi IELTS trực tuyến với đủ bốn kỹ năng. Bài viết và bài nói được AI chấm và nhận xét, giáo viên có thể chấm lại bài viết.
 
 ## Tính năng
