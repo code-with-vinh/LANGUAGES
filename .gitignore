@@ -1,0 +1,18 @@
+# Dependencies / build output
+node_modules/
+target/
+dist/
+dist-node/
+*.tsbuildinfo
+.tscache/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
